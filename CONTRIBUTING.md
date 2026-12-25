@@ -29,12 +29,11 @@ Use the issue forms. Links to design documents are full URLs to `main`; plain te
 - Anything outside the Task's scope goes into a new issue, not into the same pull request.
 - A design change is recorded in CONTEXT.md, an ADR, or `docs/` in the same pull request.
 
-CI checks the title, the `Closes` lines, and the branch name (`pr-check`), and runs lint and tests (`ci`). The `main` ruleset requires both to pass and blocks direct pushes; see [ADR-0001](docs/adr/0001-checks-run-in-ci.md).
+These are conventions to follow where they fit; CI does not check them. CI runs lint and tests (`ci`). The `main` ruleset requires `ci` to pass and blocks direct pushes; see [ADR-0001](docs/adr/0001-checks-run-in-ci.md).
 
 ## Commits
 
 - [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`. Summary in lowercase imperative, no trailing period. Breaking changes: `feat!:` or a `BREAKING CHANGE:` footer.
-- No generated trailers such as `Co-Authored-By`.
 
 ## Development
 

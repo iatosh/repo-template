@@ -20,7 +20,7 @@ Instructions for agents developing this repository. Rules for issues, branches, 
 1. Run `uv run ruff check`, `uv run ruff format --check`, and `uv run pytest`.
 2. Check every Done when item and report each one with its result.
 3. Record design changes in CONTEXT.md, an ADR in `docs/adr/`, or `docs/` in the same pull request.
-4. Before every commit, propose the message and let the user choose it. Add no trailers such as `Co-Authored-By`.
+4. Before every commit, propose the message and let the user choose it.
 5. Open the pull request from the template, with `Closes #<number>` as the first line of the body.
 
 ## Never

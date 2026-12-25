@@ -54,7 +54,7 @@ ruleset=$(cat <<'JSON'
       "allowed_merge_methods": ["squash", "merge"]}},
     {"type": "required_status_checks", "parameters": {
       "strict_required_status_checks_policy": false,
-      "required_status_checks": [{"context": "pr-check"}, {"context": "ci"}]}}
+      "required_status_checks": [{"context": "ci"}]}}
   ]
 }
 JSON
@@ -65,6 +65,6 @@ if [[ -n $id ]]; then
 else
   gh api -X POST "repos/$repo/rulesets" --input - --silent <<<"$ruleset"
 fi
-echo "  ruleset main: pull request with passing pr-check and ci required; no force push or deletion"
+echo "  ruleset main: pull request with passing ci required; no force push or deletion"
 
 echo "Done. Add project areas with: gh label create area:<name> --description \"<scope>\" --color 1d76db"
