@@ -1,6 +1,6 @@
 # repo-template
 
-Starting point for a new repository: contribution rules, issue forms, a pull request template, and CI that checks them, for Python projects managed with uv.
+Starting point for a new repository: contribution rules, issue forms, a pull request template, and CI for lint and tests, for Python projects managed with uv.
 
 ## Use
 
@@ -37,10 +37,10 @@ Starting point for a new repository: contribution rules, issue forms, a pull req
 | `CONTRIBUTING.md` | Issues, branches, pull requests, commits, releases |
 | `AGENTS.md` | How an agent works through an issue |
 | `CONTEXT.md` | Project vocabulary and words to avoid |
-| `docs/adr/` | Decision records; `0001` and `0002` explain the checks and labels below |
+| `docs/adr/` | Decision records; `0001` and `0002` explain the CI checks and labels |
+| `.claude/settings.json` | Keeps Claude Code from adding attribution to commits and pull requests |
 | `.github/ISSUE_TEMPLATE/` | Task, Feature, Decision, and Bug forms; each applies its `type:` label |
 | `.github/pull_request_template.md` | `Closes #` first, then what changed and how it was checked |
-| `.github/workflows/pr-check.yml` | Pull request title, `Closes` lines, branch name |
 | `.github/workflows/ci.yml` | ruff and pytest |
 | `.github/workflows/release.yml` | GitHub Release on a `v*` tag |
 | `scripts/bootstrap.sh` | Labels, merge options, and the `main` ruleset for a new repository |
